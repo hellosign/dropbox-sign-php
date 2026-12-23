@@ -1,8 +1,8 @@
 generatorName: php
 additionalProperties:
   packageName: dropbox/sign
-  packageVersion: "^2.1.0"
-  artifactVersion: 2.1.0
+  packageVersion: "^2.2.0"
+  artifactVersion: 2.2.0
   invokerPackage: "Dropbox\\Sign"
   sortModelPropertiesByRequiredFlag: true
   srcBasePath: src
